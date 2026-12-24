@@ -222,3 +222,4 @@ __marimo__/
 
 lora/models/
 lora/outputs/
+quantization/models/
