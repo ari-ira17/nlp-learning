@@ -219,3 +219,6 @@ __marimo__/
 
 /data/train.parquet
 /data/test.parquet
+
+lora/models/
+lora/outputs/
